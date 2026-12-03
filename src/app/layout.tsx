@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
+import CursorFX from "@/components/CursorFX";
 import { profile } from "@/content/site";
 
 export const metadata: Metadata = {
@@ -40,12 +42,13 @@ export const viewport: Viewport = {
   themeColor: "#090c0d",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning>
       <body>
         <a href="#main-content" className="skip-link">Skip to content</a>
         <SiteHeader />
+        <CursorFX />
         {children}
       </body>
     </html>

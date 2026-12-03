@@ -2,7 +2,7 @@
   "name": "kashif-ansari-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Personal engineering portfolio for Kashif Ansari — AI systems, secure infrastructure, and full-stack engineering.",
+  "description": "Personal engineering portfolio for Kashif Ansari \u2014 AI systems, secure infrastructure, and full-stack engineering.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

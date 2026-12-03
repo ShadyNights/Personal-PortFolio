@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Reveal from "@/components/Reveal";
+import CaseStudyTools from "@/components/CaseStudyTools";
 import { projects } from "@/content/site";
 
 export function generateStaticParams() {
@@ -31,7 +32,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div className="case-breadcrumb"><Link href="/#work">WORK</Link><span>/</span><span>{project.index} — {project.category}</span></div>
         <Reveal><span className="section-eyebrow">ENGINEERING CASE STUDY / {project.index}</span><h1>{project.title}</h1><p className="case-subtitle">{project.oneLiner}</p><div className="case-stack">{project.stack.map((item) => <span key={item}>{item}</span>)}</div></Reveal>
         <div className="case-hero-art"><div className="case-art-orbit" /><div className="case-art-core"><span>{project.index}</span><strong>{project.category.split(" / ")[0]}</strong><i>✳</i></div><div className="case-art-lines"><i /><i /><i /><i /><i /></div><span className="case-art-caption">SYSTEM STUDY / {project.index}</span></div>
-        <div className="case-links">{project.live && <a href={project.live} target="_blank" rel="noreferrer" className="button button-primary">Open live project <span>↗</span></a>}{project.repo && <a href={project.repo} target="_blank" rel="noreferrer" className="button button-quiet">View source code <span>↗</span></a>}</div>
+        <div className="case-links">{project.live && <a href={project.live} target="_blank" rel="noreferrer" className="button button-primary">Open live project <span>↗</span></a>}{project.repo && <a href={project.repo} target="_blank" rel="noreferrer" className="button button-quiet">View source code <span>↗</span></a>}<CaseStudyTools title={project.title} /></div>
       </section>
 
       <section className="case-metrics shell">
